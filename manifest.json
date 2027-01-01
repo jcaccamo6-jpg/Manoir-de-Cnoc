@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "scope": "./",
+  "name": "Le Manoir de Cnoc",
+  "short_name": "Manoir de Cnoc",
+  "description": "Mini-jeu point-and-click d'énigmes Illusion vs Réalité dans l'univers du Royaume des Pierres.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#160e2e",
+  "theme_color": "#1e133b",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
