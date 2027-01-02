@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = "cnoc-manor-pwa-v32";
+﻿const CACHE_NAME = "cnoc-manor-pwa-v33";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
